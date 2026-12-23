@@ -2,9 +2,9 @@
 FROM php:8.4.27-fpm-alpine3.24
 
 ARG IGBINARY_VERSION=3.2.16
-ARG APCU_VERSION=5.1.28
+ARG APCU_VERSION=5.2.0
 ARG MEMCACHED_VERSION=3.4.0
-ARG REDIS_VERSION=6.3.0
+ARG REDIS_VERSION=6.4.0
 ARG IMAGICK_VERSION=3.8.1
 ARG IMAP_VERSION=1.0.3
 ARG SMBCLIENT_VERSION=1.1.2
@@ -16,7 +16,7 @@ ENV SOURCE_LOCATION=/usr/src/nextcloud
 ENV REDIS_DB_INDEX=0
 
 # AIO settings start # Do not remove or change this line!
-ENV NEXTCLOUD_VERSION=35.0.2
+ENV NEXTCLOUD_VERSION=35.0.4
 # Required to stop hadolint from complaining about potentially sensitive data in an environment variable. 
 # It might be a good idea to reconsider using and env var for this at one point,
 # but the actual value here is just a dummy and not relevant, so we silence the warning for now.
